@@ -1,6 +1,6 @@
 ToDo: 
 
-- Better UI                   -- Done
+- Better UI                   -- Done 
 - Add BFS solver              -- Done
 - Add Djikstra solver         -- Done
 - Add A* solver
