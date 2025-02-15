@@ -6,4 +6,4 @@ ToDo:
 - Add A* solver
 - Add simple level generator 
 - Generator research
-- Add better level generator 
+- Add better level generator
